@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#F3F1EA"/>
+<rect x="0" y="0" width="720" height="900" rx="0" fill="#263746"/>
+<circle cx="96" cy="92" r="24" fill="#78968A"/>
+<text x="96" y="100" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="136" y="91" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">Morrow</text>
+<text x="136" y="111" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#B8C6C4" text-anchor="start" letter-spacing="1.3">PHARMACY INTELLIGENCE</text>
+<text x="92" y="315" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Clear stock.</text>
+<text x="92" y="368" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Confident decisions.</text>
+<text x="92" y="415" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#C6D0D1" text-anchor="start">One workspace for medicine records, batch expiry,</text>
+<text x="92" y="440" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#C6D0D1" text-anchor="start">demand signals and accountable stock decisions.</text>
+<rect x="92" y="535" width="530" height="180" rx="18" fill="#314654"/>
+<text x="122" y="577" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#C6D0D1" text-anchor="start" letter-spacing="1.4">TODAY’S FOCUS</text>
+<text x="122" y="620" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="start">Keep essential medicines</text>
+<text x="122" y="651" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="start">available — without overstocking.</text>
+<rect x="122" y="672" width="225" height="25" rx="12" fill="#78968A"/><text x="234.5" y="689" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle">INVENTORY · FORECAST · EXPIRY</text>
+<rect x="720" y="0" width="720" height="900" rx="0" fill="#FFFEFB"/>
+<text x="820" y="205" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="700" fill="#263746" text-anchor="start">Welcome back</text>
+<text x="820" y="240" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#78858A" text-anchor="start">Sign in to continue to your workspace.</text>
+<text x="820" y="309" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing="1">EMAIL ADDRESS</text>
+<rect x="820" y="326" width="430" height="52" rx="9" fill="#FFFFFF" stroke="#E5E3DA" stroke-width="1"/>
+<text x="840" y="358" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#9AA4A5" text-anchor="start">name@pharmacy.com</text>
+<text x="820" y="420" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing="1">PASSWORD</text>
+<rect x="820" y="437" width="430" height="52" rx="9" fill="#FFFFFF" stroke="#E5E3DA" stroke-width="1"/>
+<text x="840" y="469" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#9AA4A5" text-anchor="start">••••••••••••</text>
+<text x="1250" y="516" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#78968A" text-anchor="end">Forgot password?</text>
+<rect x="820" y="548" width="430" height="48" rx="9" fill="#263746"/>
+<text x="1035" y="578" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sign in</text>
+<text x="1035" y="638" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#78858A" text-anchor="middle">Access is limited according to your assigned role.</text>
+<text x="1035" y="850" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#78858A" text-anchor="middle" letter-spacing="1.2">MORROW · PHARMACY INTELLIGENCE</text>
+</svg>
