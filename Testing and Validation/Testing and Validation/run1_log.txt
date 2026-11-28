@@ -1,0 +1,80 @@
+✔ TC-01 Login valid manager (10.87747ms)
+✔ TC-02 Login wrong password (2.277435ms)
+✔ TC-03 Login empty fields (boundary) (0.197309ms)
+✔ TC-04 Login invalid email format (0.194294ms)
+✖ TC-05 Login inactive account (2.114266ms)
+✔ TC-06 Staff role cannot delete, can add sale (1.208103ms)
+✔ TC-07 Sale valid quantity (positive) (12.83058ms)
+✔ TC-08 Sale quantity 0 (boundary) (0.287095ms)
+✔ TC-09 Sale quantity 1 (boundary min valid) (0.301985ms)
+✔ TC-10 Sale exactly equals stock (boundary max) (0.325569ms)
+✔ TC-11 Sale stock+1 rejected; expired/quarantined not counted (0.253452ms)
+✔ TC-12 Sale decimal quantity (negative) (0.216373ms)
+✔ TC-13 FEFO: earliest-expiry batch used first (0.418255ms)
+✔ TC-14 Return adds stock to latest-expiry batch (0.362738ms)
+✔ TC-15 Unknown medicine rejected (0.20887ms)
+✔ TC-16 Audit log written after sale (0.307401ms)
+✔ WB-BS1 expired (days<0) (0.264675ms)
+✔ WB-BS2 quarantined (0.160215ms)
+✔ WB-BS3 risk at exactly 14 days (0.13461ms)
+✔ WB-BS4 near expiry at 15 and 30 days (0.139658ms)
+✔ WB-BS5 low stock (qty<reorder) (0.182678ms)
+✔ WB-BS6 healthy (qty==reorder, 31 days) (0.155398ms)
+✔ WB-BS7 expired AND quarantined -> expired wins (0.143703ms)
+✔ WB-RL riskLevel High/Medium/Low (0.16716ms)
+✔ WB-LP0 loop skipped: qty cannot be 0 (0.195312ms)
+✔ WB-LP1 one iteration: sale inside first batch (0.316861ms)
+✔ WB-LPN multiple iterations: sale spans two batches (0.30658ms)
+✔ WB-LPX expired + quarantined batches never touched (0.38896ms)
+✔ WB-RET return with no saleable batch (0.241452ms)
+✔ WB-SYS no signed-in user -> staff "System" (0.227987ms)
+✔ WB-AU unknown email path (0.19227ms)
+✔ WB-AU can(): no user, owner wildcard (0.200874ms)
+✔ WB-FC1 slope of rising series is positive; flat series zero (0.418392ms)
+✔ WB-FC2 recommend: cover below lead time flags shortage (1.165449ms)
+✔ WB-FC3 recommend: no sales -> No action (1.545827ms)
+✔ WB-FC4 leadTime = slowest supplier (0.178044ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 35
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 191.859829
+ℹ start of coverage report
+ℹ --------------------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ --------------------------------------------------------------------------
+ℹ js            |        |          |         | 
+ℹ  audit.js     | 100.00 |    88.89 |  100.00 | 
+ℹ  auth.js      |  86.15 |    85.71 |   75.00 | 36-38 57-62
+ℹ  forecast.js  |  91.75 |    70.97 |   86.67 | 84-88 92-94
+ℹ  inventory.js |  72.86 |    96.49 |   83.33 | 50-51 55-72 112-124 128-132
+ℹ --------------------------------------------------------------------------
+ℹ all files     |  83.58 |    87.20 |   84.00 | 
+ℹ --------------------------------------------------------------------------
+ℹ end of coverage report
+
+✖ failing tests:
+
+test at tests/morrow.test.js:12:1
+✖ TC-05 Login inactive account (2.114266ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /inactive/. Input:
+  
+  'No account found for this email.'
+  
+      at TestContext.<anonymous> (/home/claude/morrow/tests/morrow.test.js:12:143)
+      at Test.runInAsyncScope (node:async_hooks:214:14)
+      at Test.run (node:internal/test_runner/test:1047:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+      at Test.postRun (node:internal/test_runner/test:1173:19)
+      at Test.run (node:internal/test_runner/test:1101:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'No account found for this email.',
+    expected: /inactive/,
+    operator: 'match',
+    diff: 'simple'
+  }

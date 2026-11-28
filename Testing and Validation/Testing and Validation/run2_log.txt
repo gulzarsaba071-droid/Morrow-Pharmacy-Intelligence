@@ -1,0 +1,57 @@
+✔ TC-01 Login valid manager (3.161795ms)
+✔ TC-02 Login wrong password (0.543459ms)
+✔ TC-03 Login empty fields (boundary) (0.185217ms)
+✔ TC-04 Login invalid email format (0.128487ms)
+✔ TC-05 Login inactive account (0.129846ms)
+✔ TC-06 Staff role cannot delete, can add sale (1.923658ms)
+✔ TC-07 Sale valid quantity (positive) (8.03853ms)
+✔ TC-08 Sale quantity 0 (boundary) (0.172405ms)
+✔ TC-09 Sale quantity 1 (boundary min valid) (0.23577ms)
+✔ TC-10 Sale exactly equals stock (boundary max) (0.249716ms)
+✔ TC-11 Sale stock+1 rejected; expired/quarantined not counted (0.153215ms)
+✔ TC-12 Sale decimal quantity (negative) (0.108962ms)
+✔ TC-13 FEFO: earliest-expiry batch used first (0.296672ms)
+✔ TC-14 Return adds stock to latest-expiry batch (0.201535ms)
+✔ TC-15 Unknown medicine rejected (0.110786ms)
+✔ TC-16 Audit log written after sale (0.155017ms)
+✔ WB-BS1 expired (days<0) (0.167683ms)
+✔ WB-BS2 quarantined (0.086932ms)
+✔ WB-BS3 risk at exactly 14 days (0.118125ms)
+✔ WB-BS4 near expiry at 15 and 30 days (0.095228ms)
+✔ WB-BS5 low stock (qty<reorder) (0.077783ms)
+✔ WB-BS6 healthy (qty==reorder, 31 days) (0.08987ms)
+✔ WB-BS7 expired AND quarantined -> expired wins (0.08184ms)
+✔ WB-RL riskLevel High/Medium/Low (0.104815ms)
+✔ WB-LP0 loop skipped: qty cannot be 0 (0.117086ms)
+✔ WB-LP1 one iteration: sale inside first batch (0.16922ms)
+✔ WB-LPN multiple iterations: sale spans two batches (0.219931ms)
+✔ WB-LPX expired + quarantined batches never touched (0.17826ms)
+✔ WB-RET return with no saleable batch (0.126073ms)
+✔ WB-SYS no signed-in user -> staff "System" (0.117632ms)
+✔ WB-AU unknown email path (0.107672ms)
+✔ WB-AU can(): no user, owner wildcard (0.109574ms)
+✔ WB-FC1 slope of rising series is positive; flat series zero (0.324435ms)
+✔ WB-FC2 recommend: cover below lead time flags shortage (1.46559ms)
+✔ WB-FC3 recommend: no sales -> No action (0.359398ms)
+✔ WB-FC4 leadTime = slowest supplier (0.140082ms)
+ℹ tests 36
+ℹ suites 0
+ℹ pass 36
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.841299
+ℹ start of coverage report
+ℹ --------------------------------------------------------------------------
+ℹ file          | line % | branch % | funcs % | uncovered lines
+ℹ --------------------------------------------------------------------------
+ℹ js            |        |          |         | 
+ℹ  audit.js     | 100.00 |    88.89 |  100.00 | 
+ℹ  auth.js      |  86.15 |    89.29 |   75.00 | 36-38 57-62
+ℹ  forecast.js  |  91.75 |    70.97 |   86.67 | 84-88 92-94
+ℹ  inventory.js |  72.86 |    96.49 |   83.33 | 50-51 55-72 112-124 128-132
+ℹ --------------------------------------------------------------------------
+ℹ all files     |  83.58 |    88.00 |   84.00 | 
+ℹ --------------------------------------------------------------------------
+ℹ end of coverage report
