@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="stock-update-sequence" name="Sequence Diagram 2 - Stock Update">
+    <mxGraphModel dx="1548" dy="996" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="SEQUENCE DIAGRAM 2 — MEDICINE STOCK UPDATE" vertex="1">
+          <mxGeometry height="40" width="840" x="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;" value="Intelligent Pharmacy Inventory and Stock Prediction System" vertex="1">
+          <mxGeometry height="25" width="700" x="250" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#333333;fillColor=#FFFFFF;fontSize=12;" value="Pharmacy Staff" vertex="1">
+          <mxGeometry height="70" width="100" x="70" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;fontSize=12;fontStyle=1;" value="Stock Screen&lt;br&gt;(HTML/CSS)" vertex="1">
+          <mxGeometry height="55" width="165" x="245" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="logic" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;fontSize=12;fontStyle=1;" value="Stock Update Logic&lt;br&gt;(JavaScript)" vertex="1">
+          <mxGeometry height="55" width="190" x="520" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="storage" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;fontSize=12;fontStyle=1;" value="Local Storage&lt;br&gt;(Medicine Records)" vertex="1">
+          <mxGeometry height="55" width="190" x="835" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="life1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="190" as="sourcePoint" />
+            <mxPoint x="120" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="327" y="190" as="sourcePoint" />
+            <mxPoint x="327" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life3" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="615" y="190" as="sourcePoint" />
+            <mxPoint x="615" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="life4" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;strokeColor=#888888;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="190" as="sourcePoint" />
+            <mxPoint x="930" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg1" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="1. Select medicine and choose Update Stock">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="230" as="sourcePoint" />
+            <mxPoint x="327" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg2" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;" value="2. Display stock update form">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="327" y="285" as="sourcePoint" />
+            <mxPoint x="120" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg3" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="3. Enter received / adjusted quantity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="120" y="340" as="sourcePoint" />
+            <mxPoint x="327" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg4" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="4. Submit medicine ID and new quantity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="327" y="395" as="sourcePoint" />
+            <mxPoint x="615" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg5" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="5. Validate quantity and medicine details">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="615" y="450" as="sourcePoint" />
+            <mxPoint x="615" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg6" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="6. Read current medicine record">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="615" y="505" as="sourcePoint" />
+            <mxPoint x="930" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg7" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;" value="7. Return current record">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="560" as="sourcePoint" />
+            <mxPoint x="615" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg8" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;" value="8. Save updated stock quantity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="615" y="615" as="sourcePoint" />
+            <mxPoint x="930" y="615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg9" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;" value="9. Confirm record updated">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="670" as="sourcePoint" />
+            <mxPoint x="615" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg10" edge="1" parent="1" style="edgeStyle=none;html=1;rounded=0;strokeColor=#333333;strokeWidth=1.3;endArrow=block;endFill=1;fontSize=12;labelBackgroundColor=#FFFFFF;dashed=1;" value="10. Show updated stock and status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="615" y="725" as="sourcePoint" />
+            <mxPoint x="327" y="725" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#777777;fontSize=11;" value="If the entered quantity is invalid, the system displays a validation message and does not update the stock record. If updated stock is below the defined minimum level, the system marks it as low stock." vertex="1">
+          <mxGeometry height="65" width="760" x="230" y="770" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

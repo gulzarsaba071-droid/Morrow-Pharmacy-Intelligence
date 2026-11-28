@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="pharmacy-data-schema" name="Data Schema">
+    <mxGraphModel dx="1106" dy="1811" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Users&lt;/b&gt;&lt;hr/&gt;id: PK&lt;br/&gt;fullName&lt;br/&gt;email&lt;br/&gt;passwordHash&lt;br/&gt;role&lt;br/&gt;createdAt" vertex="1">
+          <mxGeometry height="145" width="230" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Suppliers&lt;/b&gt;&lt;hr/&gt;supplierId: PK&lt;br/&gt;name&lt;br/&gt;phone&lt;br/&gt;email&lt;br/&gt;address" vertex="1">
+          <mxGeometry height="145" width="230" x="340" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Medicines&lt;/b&gt;&lt;hr/&gt;medicineId: PK&lt;br/&gt;supplierId: FK&lt;br/&gt;name&lt;br/&gt;category&lt;br/&gt;unit&lt;br/&gt;reorderLevel" vertex="1">
+          <mxGeometry height="145" width="230" x="650" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Batches&lt;/b&gt;&lt;hr/&gt;batchId: PK&lt;br/&gt;medicineId: FK&lt;br/&gt;batchNumber&lt;br/&gt;purchasePrice&lt;br/&gt;sellingPrice&lt;br/&gt;quantity&lt;br/&gt;expiryDate" vertex="1">
+          <mxGeometry height="165" width="230" x="980" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Purchases&lt;/b&gt;&lt;hr/&gt;purchaseId: PK&lt;br/&gt;supplierId: FK&lt;br/&gt;userId: FK&lt;br/&gt;purchaseDate&lt;br/&gt;totalAmount&lt;br/&gt;status" vertex="1">
+          <mxGeometry height="145" width="230" x="340" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;PurchaseItems&lt;/b&gt;&lt;hr/&gt;purchaseItemId: PK&lt;br/&gt;purchaseId: FK&lt;br/&gt;batchId: FK&lt;br/&gt;quantity&lt;br/&gt;unitCost&lt;br/&gt;lineTotal" vertex="1">
+          <mxGeometry height="165" width="230" x="650" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;Sales&lt;/b&gt;&lt;hr/&gt;saleId: PK&lt;br/&gt;userId: FK&lt;br/&gt;saleDate&lt;br/&gt;totalAmount&lt;br/&gt;paymentMethod" vertex="1">
+          <mxGeometry height="145" width="230" x="40" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;SaleItems&lt;/b&gt;&lt;hr/&gt;saleItemId: PK&lt;br/&gt;saleId: FK&lt;br/&gt;batchId: FK&lt;br/&gt;quantity&lt;br/&gt;unitPrice&lt;br/&gt;lineTotal" vertex="1">
+          <mxGeometry height="145" width="230" x="340" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;ExpiryRecords&lt;/b&gt;&lt;hr/&gt;expiryRecordId: PK&lt;br/&gt;batchId: FK&lt;br/&gt;alertDate&lt;br/&gt;status" vertex="1">
+          <mxGeometry height="165" width="230" x="980" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontColor=#222222;fontSize=13;align=left;verticalAlign=top;spacing=8;" value="&lt;b&gt;StockAlerts&lt;/b&gt;&lt;hr/&gt;alertId: PK&lt;br/&gt;batchId: FK&lt;br/&gt;alertType&lt;br/&gt;message&lt;br/&gt;createdAt&lt;br/&gt;isRead" vertex="1">
+          <mxGeometry height="165" width="230" x="980" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" edge="1" parent="1" source="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e4" value="supplies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" edge="1" parent="1" source="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e5" value="has batches">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" edge="1" parent="1" source="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e6" value="receives">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" edge="1" parent="1" source="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e6" value="records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" edge="1" parent="1" source="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e7" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" edge="1" parent="1" source="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e7" value="purchased as">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" edge="1" parent="1" source="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e8" value="processes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" edge="1" parent="1" source="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e9" value="contains">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" edge="1" parent="1" source="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e9" value="sold from">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" edge="1" parent="1" source="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e10" value="tracked by">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r11" edge="1" parent="1" source="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#555555;fontSize=11;labelBackgroundColor=#ffffff;" target="e11" value="generates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontColor=#222222;" value="&lt;b&gt;Intelligent Pharmacy Inventory and Stock Prediction System&lt;/b&gt;&lt;br/&gt;Data Schema / Entity Relationship Overview" vertex="1">
+          <mxGeometry height="35" width="650" x="300" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontColor=#333333;fontSize=12;align=left;verticalAlign=middle;spacing=8;" value="&lt;b&gt;Storage approach:&lt;/b&gt; Browser Local Storage stores JSON collections for each entity. PK = Primary Key; FK = Foreign Key. Stock on hand is calculated from batch quantities and sales/purchase records." vertex="1">
+          <mxGeometry height="65" width="1170" x="40" y="880" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

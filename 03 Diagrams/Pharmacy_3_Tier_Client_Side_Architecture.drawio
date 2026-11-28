@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="pharmacy-3-tier" name="3-Tier Client-Side Architecture">
+    <mxGraphModel dx="1759" dy="1132" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="INTELLIGENT PHARMACY INVENTORY AND STOCK PREDICTION SYSTEM" vertex="1">
+          <mxGeometry height="40" width="960" x="120" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="subheading" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontStyle=1;fontColor=#333333;" value="3-Tier Client-Side Architecture" vertex="1">
+          <mxGeometry height="28" width="500" x="350" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="presentation" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontColor=#000000;fontSize=15;fontStyle=1;verticalAlign=top;spacingTop=12;" value="TIER 1: PRESENTATION TIER&lt;br&gt;&lt;font style=&#39;font-size:12px;font-weight:normal&#39;&gt;HTML and CSS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="180" width="1000" x="100" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="p_login" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Login Page" vertex="1">
+          <mxGeometry height="65" width="145" x="145" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p_dashboard" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Dashboard" vertex="1">
+          <mxGeometry height="65" width="145" x="315" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p_medicine" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Medicines and Stock Screens" vertex="1">
+          <mxGeometry height="65" width="190" x="485" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p_sales" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Purchases and Sales Screens" vertex="1">
+          <mxGeometry height="65" width="190" x="700" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="p_reports" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Reports and Prediction Screens" vertex="1">
+          <mxGeometry height="65" width="145" x="915" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="logic" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontColor=#000000;fontSize=15;fontStyle=1;verticalAlign=top;spacingTop=12;" value="TIER 2: LOGIC TIER&lt;br&gt;&lt;font style=&#39;font-size:12px;font-weight:normal&#39;&gt;JavaScript&lt;/font&gt;" vertex="1">
+          <mxGeometry height="210" width="1000" x="100" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="l_auth" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="auth.js&lt;br&gt;Login and role checks" vertex="1">
+          <mxGeometry height="75" width="190" x="135" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="l_medicine" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="medicine.js&lt;br&gt;Medicine and batch operations" vertex="1">
+          <mxGeometry height="75" width="190" x="355" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="l_inventory" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="inventory.js&lt;br&gt;Stock, expiry and low-stock alerts" vertex="1">
+          <mxGeometry height="75" width="190" x="575" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="l_sales" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="transactions.js&lt;br&gt;Purchase and sales updates" vertex="1">
+          <mxGeometry height="75" width="190" x="795" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="l_prediction" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="prediction.js and reports.js&lt;br&gt;Demand forecast and summaries" vertex="1">
+          <mxGeometry height="38" width="320" x="390" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="data" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.5;fontColor=#000000;fontSize=15;fontStyle=1;verticalAlign=top;spacingTop=12;" value="TIER 3: DATA TIER&lt;br&gt;&lt;font style=&#39;font-size:12px;font-weight:normal&#39;&gt;Browser Local Storage and Mock JSON Files&lt;/font&gt;" vertex="1">
+          <mxGeometry height="155" width="1000" x="100" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="d_local" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Local Storage&lt;br&gt;Users, medicines, batches, suppliers" vertex="1">
+          <mxGeometry height="60" width="350" x="190" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="d_json" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#666666;strokeWidth=1;fontColor=#000000;fontSize=12;align=center;verticalAlign=middle;spacing=5;" value="Mock JSON Data&lt;br&gt;Sample stock, purchase and sales records" vertex="1">
+          <mxGeometry height="60" width="350" x="660" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="p_login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="l_auth" value="User input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="p_medicine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="l_medicine" value="Screen actions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="p_sales" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="l_sales" value="Transaction input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="p_reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="l_prediction" value="Report / forecast request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="l_auth" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_local" value="Read user data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="l_medicine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_local" value="Read / update medicine data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="l_inventory" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_local" value="Update stock and alerts">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="l_sales" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_local" value="Save transaction data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="l_prediction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_json" value="Read sales history / sample data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="l_prediction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="d_local" value="Save forecast results">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="foot" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#333333;" value="The application runs in the user&#39;s browser. JavaScript handles application logic, while Local Storage / JSON keeps the project data. No separate server tier is shown in this design." vertex="1">
+          <mxGeometry height="30" width="940" x="130" y="800" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
