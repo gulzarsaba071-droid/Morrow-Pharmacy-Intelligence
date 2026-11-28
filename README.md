@@ -38,14 +38,12 @@ https://gulzarsaba071-droid.github.io/Morrow-Pharmacy-Intelligence/02-Implementa
 
 ## 5. Project Structure
 
-The project is organized into separate sections for design, implementation, and testing.
+The project is organized into separate sections for design, implementation, diagrams, and testing.
 
-- `01-Design` – Design-related files and documentation.
-- `02-Implementation` – Website source code.
-- `03-Testing` – Testing files and reports.
-
-*Note: Folder names should match the actual repository structure.*
-
+- `01-Design` – Figma design screens, style guide, and design documentation.
+- `02-Implementation` – Website source code, HTML, CSS, and JavaScript files.
+- `03 Diagrams` – System architecture, component, data schema, and UML sequence diagrams.
+- `Testing and Validation` – Test cases, testing evidence, and reports.
 ## 6. How to Run the Project Locally
 
 1. Download or clone this repository.
