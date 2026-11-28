@@ -1,5 +1,4 @@
-# Morrow-Pharmacy-Intelligence
-Intelligent Pharmacy Inventory and Stock Prediction System
+
 # Morrow Pharmacy Intelligence
 ### Intelligent Pharmacy Inventory and Stock Prediction System
 
