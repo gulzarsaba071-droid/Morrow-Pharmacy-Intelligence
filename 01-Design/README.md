@@ -76,3 +76,6 @@ The implemented application is available at:
 ## 7. Design Phase
 
 This folder contains the project's UI screen designs and Style Guide. Architecture justification, UML sequence diagrams, and interactive prototype should be maintained as separate design deliverables where applicable.
+### System Architecture
+
+Morrow Pharmacy Intelligence follows a three-tier client-side architecture consisting of the Presentation Layer, Logic Layer, and Data Layer. The Presentation Layer is developed using HTML and CSS to provide a user-friendly and responsive interface. The Logic Layer uses JavaScript to handle application functionality, including authentication, inventory management, stock prediction, expiry alerts, and report generation. The Data Layer uses browser LocalStorage and JSON-based data handling to store and retrieve application information. These layers work together to provide an organized, modular, and responsive pharmacy inventory management system.
