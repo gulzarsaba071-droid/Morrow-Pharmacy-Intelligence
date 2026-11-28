@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#F3F1EA"/>
+<rect x="0" y="0" width="252" height="900" rx="0" fill="#263746"/>
+<circle cx="36" cy="42" r="17" fill="#78968A"/>
+<text x="36" y="47" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">M</text>
+<text x="63" y="39" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Morrow</text>
+<text x="63" y="57" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="600" fill="#B8C6C4" text-anchor="start" letter-spacing="1.1">PHARMACY INTELLIGENCE</text>
+<line x1="22" y1="82" x2="230" y2="82" stroke="#435461" stroke-width="1"/>
+<text x="24" y="111" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#AEBBBE" text-anchor="start" letter-spacing="1.4">WORKSPACE</text>
+<g transform="translate(27,139) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="6" height="6" rx="1"/><rect x="12" y="2" width="6" height="6" rx="1"/><rect x="2" y="12" width="6" height="6" rx="1"/><rect x="12" y="12" width="6" height="6" rx="1"/></g>
+<text x="59" y="154" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Overview</text>
+<g transform="translate(27,186) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3a4 4 0 0 0-5.7 5.7l7 7A4 4 0 0 0 14 10z"/><path d="m6 13 7-7"/></g>
+<text x="59" y="201" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Medicines</text>
+<g transform="translate(27,233) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 9-4 9 4v12l-9 4-9-4z"/><path d="m3 6 9 4 9-4M12 10v12"/></g>
+<text x="59" y="248" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Stock &amp; batches</text>
+<g transform="translate(27,280) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h2l2.4 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 7H5"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></g>
+<text x="59" y="295" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Purchases</text>
+<g transform="translate(27,327) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 2 6-7"/></g>
+<text x="59" y="342" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Sales &amp; returns</text>
+<g transform="translate(27,374) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8z"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></g>
+<text x="59" y="389" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Suppliers</text>
+<g transform="translate(27,421) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 2 6-7"/></g>
+<text x="59" y="436" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Forecasting</text>
+<rect x="14" y="459" width="224" height="38" rx="9" fill="#314654"/>
+<rect x="14" y="467" width="3" height="22" rx="2" fill="#C77E68"/>
+<g transform="translate(27,468) scale(0.85)" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.7 2.5 17.2A2 2 0 0 0 4.2 20h15.6a2 2 0 0 0 1.7-2.8L13.7 3.7a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4m0 3h.01"/></g>
+<text x="59" y="483" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="start">Expiry watch</text>
+<g transform="translate(27,515) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5z"/><path d="M14 2v5h5M8 13h8M8 17h8"/></g>
+<text x="59" y="530" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Reports</text>
+<g transform="translate(27,562) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></g>
+<text x="59" y="577" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Team &amp; audit</text>
+<line x1="22" y1="620" x2="230" y2="620" stroke="#435461" stroke-width="1"/>
+<g transform="translate(27,641) scale(0.85)" fill="none" stroke="#AFC0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="m19 13 2 1-2 3-2-1-2 1v2h-4v-2l-2-1-2 1-2-3 2-1v-2l-2-1 2-3 2 1 2-1V5h4v2l2 1 2-1 2 3-2 1z"/></g>
+<text x="59" y="658" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#C1CCCD" text-anchor="start">Settings</text>
+<circle cx="40" cy="841" r="17" fill="#D7C9B6"/>
+<text x="40" y="845" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#263746" text-anchor="middle">SR</text>
+<text x="66" y="839" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="start">Saba Rani</text>
+<text x="66" y="855" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#AFC0C2" text-anchor="start">Pharmacy manager</text>
+<rect x="252" y="0" width="1188" height="72" rx="0" fill="#FFFEFB"/>
+<text x="284" y="28" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing="1.2">WORKSPACE</text>
+<text x="284" y="51" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#263746" text-anchor="start">Expiry risk monitor</text>
+<text x="284" y="91" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="400" fill="#78858A" text-anchor="start">Prioritize batches by expiry date and estimate the stock value exposed to expiry.</text>
+<circle cx="1350" cy="35" r="15" fill="#F3F1EA"/>
+<text x="1350" y="39" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#263746" text-anchor="middle">?</text>
+<circle cx="1392" cy="35" r="16" fill="#E7EEE9"/>
+<text x="1392" y="39" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#78968A" text-anchor="middle">SR</text>
+<rect x="284" y="119" width="256" height="104" rx="14" fill="#FFFEFB" stroke="#E5E3DA" stroke-width="1"/>
+<text x="300" y="144" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#78858A" text-anchor="start">Batches within 30 days</text>
+<text x="300" y="180" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#263746" text-anchor="start">12</text>
+<text x="300" y="202" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#C77E68" text-anchor="start">Need review</text>
+<circle cx="512" cy="147" r="12" fill="#C77E6822"/>
+<circle cx="512" cy="147" r="5" fill="#C77E68"/>
+<rect x="558" y="119" width="256" height="104" rx="14" fill="#FFFEFB" stroke="#E5E3DA" stroke-width="1"/>
+<text x="574" y="144" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#78858A" text-anchor="start">Units at risk</text>
+<text x="574" y="180" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#263746" text-anchor="start">186</text>
+<text x="574" y="202" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#C6A76B" text-anchor="start">Across flagged batches</text>
+<circle cx="786" cy="147" r="12" fill="#C6A76B22"/>
+<circle cx="786" cy="147" r="5" fill="#C6A76B"/>
+<rect x="832" y="119" width="256" height="104" rx="14" fill="#FFFEFB" stroke="#E5E3DA" stroke-width="1"/>
+<text x="848" y="144" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#78858A" text-anchor="start">Purchase value at risk</text>
+<text x="848" y="180" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#263746" text-anchor="start">Rs 26,450</text>
+<text x="848" y="202" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#7896A8" text-anchor="start">Estimated from recorded cost</text>
+<circle cx="1060" cy="147" r="12" fill="#7896A822"/>
+<circle cx="1060" cy="147" r="5" fill="#7896A8"/>
+<rect x="1106" y="119" width="302" height="104" rx="14" fill="#FFFEFB" stroke="#E5E3DA" stroke-width="1"/>
+<text x="1122" y="144" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#78858A" text-anchor="start">Already expired</text>
+<text x="1122" y="180" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#263746" text-anchor="start">3 batches</text>
+<text x="1122" y="202" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#B85F58" text-anchor="start">Keep separate from saleable stock</text>
+<circle cx="1380" cy="147" r="12" fill="#B85F5822"/>
+<circle cx="1380" cy="147" r="5" fill="#B85F58"/>
+<rect x="284" y="241" width="1124" height="580" rx="14" fill="#FFFEFB" stroke="#E5E3DA" stroke-width="1"/>
+<text x="302" y="268" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#263746" text-anchor="start">Batch expiry register</text>
+<text x="302" y="287" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#78858A" text-anchor="start">Review upcoming dates and decide the appropriate action</text>
+<rect x="304" y="264" width="112" height="25" rx="12" fill="#F5E8E2"/><text x="360.0" y="281" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#C77E68" text-anchor="middle">NEXT 30 DAYS</text>
+<rect x="430" y="260" width="215" height="32" rx="8" fill="#F3F1EA"/>
+<text x="445" y="281" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#78858A" text-anchor="start">⌕  Search medicine / batch</text>
+<rect x="1265" y="260" width="123" height="34" rx="8" fill="#263746"/><text x="1326.5" y="282" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle">Export report</text>
+<rect x="304" y="311" width="1084" height="34" rx="7" fill="#F5F4EF"/>
+<text x="316" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">MEDICINE / BATCH</text>
+<text x="566" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">EXPIRY DATE</text>
+<text x="711" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">QUANTITY</text>
+<text x="816" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">UNIT COST</text>
+<text x="931" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">VALUE EXPOSED</text>
+<text x="1076" y="333" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="700" fill="#78858A" text-anchor="start" letter-spacing=".6">RISK LEVEL</text>
+<line x1="304" y1="399" x2="1388" y2="399" stroke="#E5E3DA" stroke-width="1"/>
+<text x="316" y="370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#263746" text-anchor="start">Azithromycin 250mg · AZ-2408</text>
+<text x="566" y="370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">04 Dec 2026</text>
+<text x="711" y="370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">24</text>
+<text x="816" y="370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 185</text>
+<text x="931" y="370" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 4,440</text>
+<rect x="1074" y="354" width="58" height="25" rx="12" fill="#F5E8E2"/><text x="1103.0" y="371" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#C77E68" text-anchor="middle">High</text>
+<line x1="304" y1="453" x2="1388" y2="453" stroke="#E5E3DA" stroke-width="1"/>
+<text x="316" y="424" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#263746" text-anchor="start">Vitamin D3 · VD-1182</text>
+<text x="566" y="424" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">09 Dec 2026</text>
+<text x="711" y="424" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">18</text>
+<text x="816" y="424" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 420</text>
+<text x="931" y="424" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 7,560</text>
+<rect x="1074" y="408" width="58" height="25" rx="12" fill="#F5E8E2"/><text x="1103.0" y="425" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#C77E68" text-anchor="middle">High</text>
+<line x1="304" y1="507" x2="1388" y2="507" stroke="#E5E3DA" stroke-width="1"/>
+<text x="316" y="478" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#263746" text-anchor="start">Cough Syrup · CS-0921</text>
+<text x="566" y="478" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">14 Dec 2026</text>
+<text x="711" y="478" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">11</text>
+<text x="816" y="478" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 210</text>
+<text x="931" y="478" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 2,310</text>
+<rect x="1074" y="462" width="62.599999999999994" height="25" rx="12" fill="#F4EEDC"/><text x="1105.3" y="479" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#927744" text-anchor="middle">Medium</text>
+<line x1="304" y1="561" x2="1388" y2="561" stroke="#E5E3DA" stroke-width="1"/>
+<text x="316" y="532" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#263746" text-anchor="start">Cetirizine 10mg · CE-8812</text>
+<text x="566" y="532" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">18 Dec 2026</text>
+<text x="711" y="532" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">42</text>
+<text x="816" y="532" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 65</text>
+<text x="931" y="532" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 2,730</text>
+<rect x="1074" y="516" width="62.599999999999994" height="25" rx="12" fill="#F4EEDC"/><text x="1105.3" y="533" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#927744" text-anchor="middle">Medium</text>
+<line x1="304" y1="615" x2="1388" y2="615" stroke="#E5E3DA" stroke-width="1"/>
+<text x="316" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#263746" text-anchor="start">ORS Sachet · OR-0914</text>
+<text x="566" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">22 Dec 2026</text>
+<text x="711" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">36</text>
+<text x="816" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 28</text>
+<text x="931" y="586" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="400" fill="#263746" text-anchor="start">Rs 1,008</text>
+<rect x="1074" y="570" width="58" height="25" rx="12" fill="#E8F0EA"/><text x="1103.0" y="587" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#668675" text-anchor="middle">Low</text>
+<text x="304" y="795" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="400" fill="#78858A" text-anchor="start">Estimated exposure is based on recorded batch quantity × purchase cost; it is not a confirmed loss.</text>
+</svg>
