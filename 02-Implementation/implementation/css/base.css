@@ -1,0 +1,81 @@
+/* ==========================================================
+   Morrow — base styles: design tokens, reset, typography
+   Tokens come straight from the Figma style guide.
+   ========================================================== */
+:root {
+  /* Core palette */
+  --slate: #263746;
+  --slate-2: #314654;
+  --slate-3: #435461;
+  --sage: #78968a;
+  --ivory: #f3f1ea;
+  --paper: #fffefb;
+  --terracotta: #c77e68;
+  --blue-grey: #7896a8;
+  --gold: #c6a76b;
+  --gold-text: #927744;
+  --danger: #b85f58;
+
+  /* Neutrals */
+  --muted: #78858a;
+  --line: #e5e3da;
+  --table-head: #f5f4ef;
+  --nav-text: #c1cccd;
+  --nav-muted: #afc0c2;
+
+  /* Soft tints used by pills */
+  --terracotta-soft: #f5e8e2;
+  --gold-soft: #f4eedc;
+  --blue-soft: #e8eff3;
+  --sage-soft: #e7eee9;
+
+  --radius-card: 14px;
+  --radius-pill: 999px;
+  --font: "Inter", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--slate);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; border: 0; background: none; padding: 0; }
+a { color: inherit; text-decoration: none; }
+table { border-collapse: collapse; width: 100%; }
+svg { display: block; }
+
+.h1 { font-size: 42px; font-weight: 700; line-height: 1.25; }
+.h2 { font-size: 25px; font-weight: 700; }
+.h3 { font-size: 15px; font-weight: 700; }
+.eyebrow {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.3px;
+  text-transform: uppercase; color: var(--muted);
+}
+.hidden { display: none !important; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+:focus-visible { outline: 2px solid var(--blue-grey); outline-offset: 2px; }
+
+/* Brand mark shared by the login page and the app sidebar */
+.brand-mark {
+  width: 34px; height: 34px; border-radius: 50%; background: var(--sage);
+  color: #fff; font-weight: 700; font-size: 15px;
+  display: grid; place-items: center; flex: none;
+}
+.brand-name { color: #fff; font-size: 17px; font-weight: 700; line-height: 1.1; }
+.brand-sub { color: #b8c6c4; font-size: 7px; font-weight: 600; letter-spacing: 1.1px; margin-top: 3px; }
+

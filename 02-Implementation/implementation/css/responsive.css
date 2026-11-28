@@ -1,0 +1,44 @@
+/* ==========================================================
+   Morrow — responsive rules (desktop → tablet → mobile)
+   ========================================================== */
+@media (max-width: 1180px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-main { grid-template-columns: 1fr; }
+  .tile-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .sidebar { transform: translateX(-100%); transition: transform .25s ease; box-shadow: none; }
+  .app.nav-open .sidebar { transform: none; box-shadow: 12px 0 40px rgba(38,55,70,.3); }
+  .app.nav-open .scrim { display: block; position: fixed; inset: 0; background: rgba(38,55,70,.45); z-index: 25; }
+  .main { margin-left: 0; }
+  .menu-btn { display: inline-grid; }
+  .topbar { padding: 0 18px; }
+  .view { padding: 12px 18px 28px; }
+  .two-col { grid-template-columns: 1fr; }
+
+  .login { grid-template-columns: 1fr; }
+  .login-brand-panel { padding: 32px 28px; }
+  .login-hero { margin-top: 48px; }
+  .login-hero h1 { font-size: 32px; }
+  .focus-card { margin-top: 40px; }
+  .login-form-panel { padding: 56px 24px 90px; align-items: center; }
+  .login-brand { margin-left: 0; }
+}
+
+@media (max-width: 600px) {
+  .grid-4, .tile-grid { grid-template-columns: 1fr; }
+  .kpi .value { font-size: 22px; }
+  .toolbar .search { min-width: 100%; order: 3; }
+  .toolbar .btn { margin-left: auto; }
+  .topbar .page-title { font-size: 16px; }
+  .toasts { left: 16px; right: 16px; bottom: 16px; }
+  .modal { padding: 18px; }
+  .login-form h2 { font-size: 30px; }
+  .login-form .lead { margin-bottom: 36px; }
+}
+
+@media print {
+  .sidebar, .topbar, .toasts, .btn, .scrim { display: none !important; }
+  .main { margin-left: 0; }
+}
